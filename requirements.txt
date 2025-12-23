@@ -1,0 +1,12 @@
+streamlit
+pandas
+openpyxl
+langchain
+langchain-groq
+langchain_community
+langchain_huggingface
+faiss-cpu
+openpyxl
+pypdf
+numpy<2.0
+python-dotenv
